@@ -1,0 +1,301 @@
+/*
+ * Global styles. Same look as learnalgorithms.dev (dark navbar and footer, cards,
+ * pills), with the blue of the algoritmoazul.com icon.
+ */
+
+:root {
+  --ifm-color-primary: #1f6feb;
+  --ifm-color-primary-dark: #1a63d6;
+  --ifm-color-primary-darker: #185ec9;
+  --ifm-color-primary-darkest: #144ea6;
+  --ifm-color-primary-light: #3b82f6;
+  --ifm-color-primary-lighter: #60a5fa;
+  --ifm-color-primary-lightest: #93c5fd;
+  --ifm-code-font-size: 90%;
+  --ifm-navbar-background-color: #0b1f3a;
+  --ifm-navbar-link-color: #cbd5e1;
+  --ifm-navbar-link-hover-color: #93c5fd;
+  --ifm-footer-background-color: #303846;
+  --az-soft: #eaf2ff;
+  --tema-observar: #0e7490;
+  --tema-pesca: #b45309;
+  --tema-contaminacion: #7c3aed;
+  --tema-clima: #dc2626;
+  --tema-vida: #15803d;
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: #60a5fa;
+  --ifm-color-primary-dark: #7fb6fc;
+  --ifm-color-primary-darker: #6aa8fb;
+  --ifm-color-primary-darkest: #3b82f6;
+  --ifm-color-primary-light: #a9d0fe;
+  --ifm-color-primary-lighter: #93c5fd;
+  --ifm-color-primary-lightest: #dbeafe;
+  --az-soft: #13233d;
+  --tema-observar: #22d3ee;
+  --tema-pesca: #fbbf24;
+  --tema-contaminacion: #a78bfa;
+  --tema-clima: #f87171;
+  --tema-vida: #4ade80;
+}
+
+/* ── Navbar (dark, like learnalgorithms.dev) ─────────────── */
+.navbar {
+  box-shadow: none;
+}
+
+.navbar__title {
+  color: #f1f5f9;
+  font-weight: 700;
+}
+
+.navbar__link--active {
+  color: var(--ifm-navbar-link-hover-color);
+}
+
+@media (max-width: 996px) {
+  .navbar__toggle {
+    color: var(--ifm-navbar-link-color);
+  }
+}
+
+@media (max-width: 600px) {
+  .navbar__title {
+    display: none;
+  }
+}
+
+.navbar-sidebar .menu__link {
+  color: var(--ifm-navbar-link-color);
+}
+
+.navbar-sidebar .menu__link:hover,
+.navbar-sidebar .menu__link--active {
+  color: var(--ifm-navbar-link-hover-color);
+}
+
+.navbar-sidebar__back {
+  color: #e2e8f0;
+  background: rgb(255 255 255 / 6%);
+}
+
+.navbar [class*='colorModeToggle'] button,
+.navbar-sidebar [class*='colorModeToggle'] button,
+.navbar [class*='toggleButton'],
+.navbar-sidebar [class*='toggleButton'] {
+  color: #f1f5f9 !important;
+  background: rgb(255 255 255 / 8%);
+  border: 1px solid rgb(255 255 255 / 22%);
+}
+
+.navbar [class*='colorModeToggle'] button:hover,
+.navbar-sidebar [class*='colorModeToggle'] button:hover,
+.navbar [class*='toggleButton']:hover,
+.navbar-sidebar [class*='toggleButton']:hover {
+  background: rgb(255 255 255 / 18%);
+  color: #ffffff !important;
+}
+
+/* LinkedIn icon at the right of the navbar */
+.navbar-linkedin {
+  display: inline-flex;
+  align-items: center;
+  padding: 0 0.6rem;
+  color: var(--ifm-navbar-link-color);
+}
+
+.navbar-linkedin:hover {
+  color: var(--ifm-navbar-link-hover-color);
+}
+
+/* ── Footer (same as learnalgorithms.dev) ────────────────── */
+.footer__copyright {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.la-footer-credit {
+  font-size: 0.9rem;
+}
+
+.la-footer-credit a {
+  color: #93c5fd;
+  text-decoration: none;
+}
+
+.la-footer-credit a:hover {
+  color: #ffffff;
+}
+
+.la-footer-tech {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.25rem;
+  font-size: 0.78rem;
+  opacity: 0.75;
+}
+
+.la-footer-tech a {
+  color: inherit;
+}
+
+.fam-family {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem 1.25rem;
+  font-size: 0.78rem;
+  border-top: 1px solid rgb(255 255 255 / 12%);
+  padding-top: 0.9rem;
+  max-width: 1120px;
+  width: 100%;
+}
+
+.fam-family a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: #cbd5e1;
+  text-decoration: none;
+}
+
+.fam-family a:hover {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.fam-family a[aria-current] {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.fam-family img {
+  border-radius: 4px;
+  box-shadow: 0 0 0 1px rgb(255 255 255 / 25%);
+}
+
+/* ── Reading pages ───────────────────────────────────────── */
+html,
+body {
+  overflow-x: clip;
+}
+
+main article,
+.markdown {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.markdown {
+  font-size: 1.04rem;
+  line-height: 1.75;
+}
+
+.markdown h1 {
+  font-size: clamp(1.9rem, 4vw, 2.5rem);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.markdown h2 {
+  margin-top: 2.5rem;
+}
+
+.markdown table {
+  display: block;
+  width: max-content;
+  max-width: 100%;
+  overflow-x: auto;
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.markdown table thead tr {
+  background: var(--az-soft);
+}
+
+.markdown blockquote {
+  border-left-color: var(--ifm-color-primary);
+  background: var(--az-soft);
+  padding: 0.75rem 1rem;
+  border-radius: 0 8px 8px 0;
+}
+
+.markdown img {
+  border-radius: 8px;
+}
+
+/* Text pages (about, indexes, summaries): a comfortable reading width */
+html.text-page main.container,
+html.post-page main.container {
+  max-width: 860px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+html.article-page main.container {
+  max-width: 1240px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Docusaurus gives MDX pages 8 + 2 of 12 columns, which leaves a third of the
+   width empty: the long article takes 9 columns and the table of contents 3. */
+@media (min-width: 997px) {
+  html.article-page main.container > .row > .col--8 {
+    --ifm-col-width: 75%;
+  }
+
+  html.article-page main.container > .row > .col--2 {
+    --ifm-col-width: 25%;
+  }
+}
+
+/* ── Topic chips (links to /temas/<slug>) ─────────────────── */
+.tema-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.15rem 0.65rem;
+  border-radius: 999px;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  background: var(--ifm-background-surface-color);
+  color: var(--ifm-color-emphasis-800);
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-decoration: none !important;
+  white-space: nowrap;
+}
+
+.tema-chip:hover {
+  border-color: var(--ifm-color-primary);
+  color: var(--ifm-color-primary);
+}
+
+.tema-chip::before {
+  content: '';
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: var(--tema-color, currentColor);
+}
+
+.tema-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+@media print {
+  .navbar,
+  .footer {
+    display: none !important;
+  }
+}

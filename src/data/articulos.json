@@ -1,0 +1,16 @@
+[
+  {
+    "url": "/articulos/barcos-oscuros",
+    "title": "Barcos oscuros: cómo los satélites y el aprendizaje profundo destapan la pesca que no se ve",
+    "date": "2026-12-08",
+    "temas": ["pesca", "observar"],
+    "excerpt": "La mayoría de los pesqueros no dice dónde está. Combinando imágenes de satélite y redes neuronales, un equipo de investigación consiguió mapear también a los que no se dejan ver."
+  },
+  {
+    "url": "/articulos/flotadores-argo",
+    "title": "Argo: casi 4.000 robots que bucean para tomar el pulso al océano",
+    "date": "2026-12-08",
+    "temas": ["observar", "clima"],
+    "excerpt": "Flotan a mil metros de profundidad, bajan a dos mil cada diez días y suben midiendo la temperatura y la salinidad del agua. Sus datos son abiertos y llegan casi en tiempo real."
+  }
+]

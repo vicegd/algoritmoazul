@@ -1,0 +1,7 @@
+[
+  {"slug": "observar", "name": "Observar el océano", "text": "Satélites, sensores y robots que miden el mar, y los algoritmos que convierten sus datos en conocimiento."},
+  {"slug": "pesca", "name": "Pesca sostenible", "text": "Cómo la informática ayuda a vigilar la pesca, descubrir la ilegal y gestionar mejor los recursos."},
+  {"slug": "contaminacion", "name": "Contaminación", "text": "Detectar y seguir plásticos, vertidos y ruido para saber dónde actuar."},
+  {"slug": "clima", "name": "Clima y océano", "text": "El mar regula el clima del planeta: medir cómo cambia es el primer paso para entenderlo."},
+  {"slug": "vida", "name": "Vida marina", "text": "Contar, identificar y proteger especies con imágenes, sonido y modelos."}
+]

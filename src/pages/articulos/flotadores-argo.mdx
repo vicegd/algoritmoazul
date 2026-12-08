@@ -1,0 +1,46 @@
+---
+title: "Argo: casi 4.000 robots que bucean para tomar el pulso al océano"
+description: "Flotan a mil metros de profundidad, bajan a dos mil cada diez días y suben midiendo la temperatura y la salinidad del agua. Sus datos son abiertos y llegan casi en tiempo real."
+hide_table_of_contents: true
+wrapperClassName: post-page
+---
+
+import PostHeader from '@site/src/components/PostHeader';
+
+<PostHeader url="/articulos/flotadores-argo" />
+
+## Medir un océano entero
+
+Durante siglos, conocer la temperatura del mar en profundidad exigía salir en barco, detenerse y bajar instrumentos con un cable. Era caro y lento, y dejaba enormes zonas del planeta sin medir, sobre todo en invierno y en los mares más remotos.
+
+En el año 2000 empezó a desplegarse una idea diferente: en lugar de llevar los instrumentos al mar, dejar que el mar los lleve. Así nació **Argo**, un programa internacional que hoy mantiene una flota de **casi 4.000 flotadores robóticos** repartidos por todos los océanos. Su nombre viene de la nave mitológica de Jasón, como guiño a los satélites altimétricos *Jason* con los que se complementa.
+
+## Un ciclo de diez días
+
+Cada flotador es un cilindro de unos dos metros que pesa entre 20 y 30 kilos. No tiene motor: sube y baja cambiando su flotabilidad, como un submarino, inflando o desinflando una vejiga con aceite. Su rutina es siempre la misma:
+
+1. **Deriva** durante unos nueve días a unos **1.000 metros** de profundidad, arrastrado por las corrientes.
+2. **Desciende** hasta los **2.000 metros**.
+3. **Asciende** hasta la superficie durante unas seis horas, midiendo por el camino la temperatura, la salinidad (a través de la conductividad del agua) y la presión.
+4. **Transmite** sus datos por satélite cuando llega arriba, y vuelve a empezar.
+
+Cada subida produce un **perfil**: una columna de datos que describe el agua desde los 2.000 metros hasta la superficie. Entre todos los flotadores se obtienen del orden de **100.000 perfiles al año**, y en julio de 2024 el programa alcanzó los **tres millones de perfiles** desde su inicio.
+
+## Dónde están los algoritmos
+
+Un flotador por sí solo es un termómetro que viaja. Lo valioso aparece cuando los datos de miles de ellos se procesan juntos, y eso es trabajo de la informática:
+
+- **Control de calidad.** Antes de publicar cada perfil, unas pruebas automáticas buscan valores imposibles, saltos bruscos o sensores que empiezan a fallar. Después, especialistas revisan los datos con más calma.
+- **De puntos a mapas.** Los flotadores están dispersos y se mueven. Para obtener mapas continuos de temperatura y salinidad de todo el océano, se combinan sus medidas con métodos estadísticos de interpolación que estiman los valores entre unos puntos y otros.
+- **Datos abiertos y rápidos.** Todo se publica de forma libre y casi en tiempo real, de modo que lo usan servicios de predicción del tiempo, modelos climáticos, científicos y cualquier persona interesada.
+
+## Por qué importa
+
+El océano absorbe la mayor parte del calor extra que retienen los gases de efecto invernadero. Gracias a Argo podemos calcular **cuánto calor almacena el océano** y cómo cambia año tras año, con una cobertura que antes era impensable. Esos datos ayudan a mejorar las predicciones del tiempo y del clima, a entender fenómenos como El Niño y a seguir la subida del nivel del mar, porque el agua se dilata al calentarse.
+
+El programa sigue creciendo: hay versiones que bajan hasta el fondo marino (*Deep Argo*) y otras que miden también el oxígeno, el pH o los nutrientes (*Argo biogeoquímico*), para entender no solo la física del océano, sino también su química y su vida.
+
+## Para saber más
+
+- [Argo](https://argo.ucsd.edu/): web del programa, con el estado de la flota y el acceso a los datos.
+- [Argo en NOAA](https://www.aoml.noaa.gov/phod/argo/): explicación del funcionamiento de los flotadores.

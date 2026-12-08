@@ -1,0 +1,17 @@
+---
+title: "Artículos"
+description: "Artículos de divulgación en español sobre cómo la informática ayuda a conocer, vigilar y proteger el mar."
+hide_table_of_contents: true
+wrapperClassName: text-page
+---
+
+import PostCard from '@site/src/components/PostCard';
+import {articulos} from '@site/src/components/siteData';
+
+# Artículos
+
+Historias reales en las que la informática (satélites, sensores, robots, datos y algoritmos) ayuda a conocer y cuidar el mar, contadas sin tecnicismos.
+
+<div style={{display: 'grid', gap: '1.1rem', marginTop: '2rem'}}>
+  {articulos.map((p) => <PostCard key={p.url} post={p} />)}
+</div>

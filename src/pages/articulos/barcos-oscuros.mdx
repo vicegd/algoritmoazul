@@ -1,0 +1,54 @@
+---
+title: "Barcos oscuros: cómo los satélites y el aprendizaje profundo destapan la pesca que no se ve"
+description: "La mayoría de los pesqueros no dice dónde está. Combinando imágenes de satélite y redes neuronales, un equipo de investigación consiguió mapear también a los que no se dejan ver."
+hide_table_of_contents: true
+wrapperClassName: post-page
+---
+
+import PostHeader from '@site/src/components/PostHeader';
+
+<PostHeader url="/articulos/barcos-oscuros" />
+
+## Un mar lleno de barcos que nadie ve
+
+En tierra tenemos mapas de casi cada carretera y cada edificio. En el mar, en cambio, buena parte de lo que ocurre es invisible. Muchos barcos llevan un sistema llamado **AIS** (*Automatic Identification System*), una especie de baliza que emite cada pocos segundos su identidad, su posición y su rumbo. Gracias a él se evitan colisiones, y gracias a él también se pueden seguir desde un ordenador los movimientos de miles de buques.
+
+El problema es que el AIS no lo llevan todos. Las normas cambian según el país, el tamaño del barco y su actividad, hay zonas del océano donde la recepción es mala y, sobre todo, quien pesca donde no debe tiene un motivo muy claro para apagarlo. Un trabajo de 2024 en la revista *One Earth* estimaba que **cerca del 98 % de los 4,9 millones de barcos de la flota pesquera mundial no emite públicamente su posición**.
+
+## Mirar desde el espacio
+
+Si los barcos no dicen dónde están, hay que ir a buscarlos. Para eso están los satélites de observación de la Tierra, que fotografían el océano de forma continua. Hay dos tipos de imágenes especialmente útiles:
+
+- **Imágenes ópticas**, como fotografías muy detalladas, que funcionan de día y sin nubes.
+- **Imágenes de radar** (radar de apertura sintética), que "ven" de día y de noche y atraviesan las nubes: un casco metálico refleja la señal y aparece como un punto brillante sobre el agua oscura.
+
+La dificultad es el volumen. Revisar a mano todas esas imágenes sería imposible, y aquí es donde entran los algoritmos.
+
+## Lo que hicieron
+
+En enero de 2024, un equipo liderado por la organización Global Fishing Watch, junto con varias universidades, publicó en la revista *Nature* el primer mapa global de la actividad industrial en el mar. Analizaron **unos dos millones de gigabytes** de imágenes de radar y ópticas tomadas entre 2017 y 2021 en las aguas costeras, donde se concentra la mayor parte de la actividad.
+
+El proceso, simplificado, tiene tres pasos:
+
+1. **Detectar.** Una red neuronal de aprendizaje profundo, entrenada con ejemplos, localiza en cada imagen los objetos que parecen barcos o infraestructuras fijas (como plataformas o aerogeneradores).
+2. **Clasificar.** Otros modelos estiman si cada barco detectado es pesquero o no lo es, a partir de su tamaño, su forma y dónde y cómo se mueve.
+3. **Cruzar.** Cada detección se compara con los datos de AIS. Si en ese lugar y a esa hora ningún barco estaba emitiendo, el barco detectado es un "barco oscuro".
+
+## Lo que encontraron
+
+El resultado fue sorprendente: **alrededor del 75 % de los pesqueros industriales detectados no aparecía en los sistemas públicos de seguimiento**. Es decir, el mapa de la pesca que teníamos hasta entonces mostraba solo una pequeña parte de la realidad.
+
+No todos esos barcos hacen algo ilegal: muchos simplemente no están obligados a llevar AIS o faenan en zonas con mala cobertura. Pero saber dónde están todos es el primer paso para que las autoridades puedan centrar sus inspecciones en los lugares y los barcos con más riesgo.
+
+## Por qué importa
+
+- **Proteger los recursos.** La pesca ilegal y no declarada vacía caladeros y perjudica a quienes pescan respetando las normas.
+- **Vigilar las áreas protegidas.** Un mapa así permite comprobar si alguien faena dentro de una reserva marina.
+- **Transparencia.** Los datos y los mapas se publican de forma abierta, para que cualquiera pueda consultarlos.
+
+Es un buen ejemplo de lo que este sitio quiere contar: no se trata de un algoritmo milagroso, sino de combinar datos de distintas fuentes, modelos que aprenden de ejemplos y mucho trabajo de verificación para ver lo que antes no se veía.
+
+## Para saber más
+
+- Paolo, F. S., Kroodsma, D., *et al.* (2024). Satellite mapping reveals extensive industrial activity at sea. *Nature*, 625, 85–91. [DOI: 10.1038/s41586-023-06825-8](https://doi.org/10.1038/s41586-023-06825-8)
+- [Global Fishing Watch](https://globalfishingwatch.org/): mapas y datos abiertos sobre la actividad pesquera.

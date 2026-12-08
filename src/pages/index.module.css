@@ -1,0 +1,309 @@
+/* Same layout as the trustworthy-algorithms.com home page, in blue. */
+.main {
+  padding: 5rem 2rem;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.intro {
+  text-align: center;
+  max-width: 780px;
+  margin: 0 auto 3.5rem;
+}
+
+.heroEyebrow {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ifm-color-primary-darkest);
+  margin-bottom: 1.1rem;
+}
+
+[data-theme='dark'] .heroEyebrow {
+  color: var(--ifm-color-primary-lighter);
+}
+
+.introTitle {
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  font-weight: 800;
+  line-height: 1.15;
+  margin: 0 0 1.25rem;
+}
+
+.introText {
+  font-size: 1.05rem;
+  line-height: 1.75;
+  color: var(--ifm-color-emphasis-700);
+  margin-bottom: 2rem;
+}
+
+.heroButtons {
+  display: flex;
+  justify-content: center;
+}
+
+.btnPrimary {
+  background: #1f6feb !important;
+  border-color: #1f6feb !important;
+  color: #fff !important;
+  font-weight: 600;
+}
+
+.btnPrimary:hover {
+  background: #144ea6 !important;
+  border-color: #144ea6 !important;
+}
+
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.card {
+  flex: 0 1 calc((100% - 4rem) / 3);
+  min-width: 280px;
+  display: flex;
+  flex-direction: column;
+  padding: 2rem;
+  border-radius: 12px;
+  border: 1px solid var(--ifm-color-emphasis-200);
+  background: var(--ifm-background-surface-color);
+  border-top: 4px solid var(--card-accent);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px rgb(0 0 0 / 10%);
+}
+
+.cardEyebrow {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--ifm-color-emphasis-600);
+  margin: 0 0 0.35rem;
+}
+
+.cardTitle {
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin: 0 0 0.6rem;
+}
+
+.cardTitleLink {
+  color: var(--ifm-heading-color);
+}
+
+.cardTitleLink:hover {
+  color: var(--card-accent);
+  text-decoration: none;
+}
+
+.cardDescription {
+  font-size: 0.93rem;
+  line-height: 1.65;
+  color: var(--ifm-color-emphasis-700);
+  margin-bottom: 1.1rem;
+}
+
+.cardTopics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.25rem;
+}
+
+.cardTopic {
+  display: inline-block;
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  color: var(--ifm-color-emphasis-700);
+  text-decoration: none !important;
+}
+
+.cardTopicUsed {
+  border-color: var(--card-accent);
+  color: var(--card-accent);
+  background: color-mix(in srgb, var(--card-accent) 10%, transparent);
+}
+
+.cardTopic:hover {
+  border-color: var(--card-accent);
+  color: var(--card-accent);
+}
+
+.cardFooter {
+  margin-top: auto;
+}
+
+.cardLink {
+  font-weight: 700;
+  color: var(--card-accent);
+}
+
+.legend {
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--ifm-color-emphasis-600);
+  margin-top: 1.25rem;
+}
+
+.part {
+  margin-top: 4rem;
+}
+
+.partHead {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.partTitle {
+  font-size: 1.6rem;
+  margin: 0;
+}
+
+.posts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+@media (max-width: 640px) {
+  .main {
+    padding: 3rem 1.25rem;
+  }
+}
+
+@media (max-width: 996px) {
+  .card {
+    flex-basis: 100%;
+    max-width: 560px;
+  }
+}
+
+.heroButtons {
+  gap: 0.85rem;
+  flex-wrap: wrap;
+}
+
+.btnSecondary {
+  border: 2px solid #1f6feb !important;
+  color: #1f6feb !important;
+  background: transparent !important;
+  font-weight: 600;
+}
+
+.btnSecondary:hover {
+  background: var(--az-soft) !important;
+}
+
+[data-theme='dark'] .btnSecondary {
+  border-color: var(--ifm-color-primary) !important;
+  color: var(--ifm-color-primary) !important;
+}
+
+.partFirst {
+  margin-top: 0;
+}
+
+/* Compact band with the topics */
+.band {
+  margin-top: 4rem;
+  padding: 2rem;
+  border-radius: 14px;
+  background: var(--az-soft);
+}
+
+.bandTitle {
+  font-size: 1.35rem;
+  margin: 0 0 0.4rem;
+}
+
+.bandText {
+  font-size: 0.95rem;
+  color: var(--ifm-color-emphasis-700);
+  margin: 0 0 1.25rem;
+}
+
+.dims {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.dim {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: 1rem 1.1rem;
+  border-radius: 10px;
+  background: var(--ifm-background-surface-color);
+  border-left: 4px solid var(--card-accent);
+  color: inherit;
+  text-decoration: none !important;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.dim:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgb(0 0 0 / 8%);
+}
+
+.dimName {
+  font-weight: 800;
+  font-size: 1.05rem;
+  color: var(--card-accent);
+}
+
+.dimCount {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ifm-color-emphasis-600);
+}
+
+.dimText {
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: var(--ifm-color-emphasis-700);
+}
+
+.bandLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin: 1.1rem 0 0;
+  font-weight: 600;
+}
+
+.waves {
+  display: block;
+  width: min(420px, 80%);
+  height: 28px;
+  margin: 2.5rem auto 0;
+  fill: none;
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+
+.waves path:first-child {
+  stroke: var(--ifm-color-primary);
+}
+
+.waves path:last-child {
+  stroke: var(--ifm-color-primary-lightest);
+}
