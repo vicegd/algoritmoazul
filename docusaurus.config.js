@@ -95,6 +95,11 @@ const config = {
         author: {'@type': 'Person', name: 'Vicente García Díaz', url: 'https://www.vicentegarciadiaz.com'},
       }),
     },
+    // Contador de visitas sin cookies, el mismo para todas mis webs (stats.garcia.at)
+    {
+      tagName: 'script',
+      attributes: {src: 'https://stats.garcia.at/s.js', defer: 'defer'},
+    },
   ],
 };
 
